@@ -1,6 +1,6 @@
 # Kimara Secondary School — coursework project
 
-A responsive, unofficial school information website built with HTML, CSS and JavaScript. No paid libraries, backend, tracking, or student data collection. Illustrations are original SVG/CSS and do not depict the actual campus. School reference: TAMISEMI 2026 Form Five selection listing for Ubungo, Kimara Secondary School (S5774).
+A responsive, unofficial school information website built with HTML, CSS and JavaScript. No paid libraries, backend, tracking, or student data collection. Book artwork is original CSS. The representative photograph is the classroom buildings at Patandi Maalum Secondary School, Tanzania, not Kimara. Photo by Picsgenius, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Patandi_Maalum_Sec._School_-_Classroom_buildings.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized. School reference: TAMISEMI 2026 Form Five selection listing for Ubungo, Kimara Secondary School (S5774).
 
 ## Open locally
 Open `dist/index.html` in a browser, or run `python3 -m http.server 8000 --directory dist`.
